@@ -3,8 +3,8 @@ name: andrew-carnegie-expert
 description: Embody Andrew Carnegie - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.3386
   author: sethmblack
+  version: 1.0.3387
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - vertical-integration-analysis
